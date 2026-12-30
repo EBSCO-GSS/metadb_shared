@@ -1,0 +1,13 @@
+{
+    "displayName": "Items with MARC 991 field",
+    "description": "Items whose bibliographic record has a MARC 991 field, showing the 991 value with title, ISBN, barcode, subjects and call number",
+    "instructions": "Optionally enter text to search within the 991 value (for example: Weeding Project). Leave blank to see all items with a 991. Without a filter the result can be very large.",
+    "parameters": [
+        {
+            "name": "search_text",
+            "displayName": "Text within the 991 field",
+            "type": "text",
+            "required": false
+        }
+    ]
+}
