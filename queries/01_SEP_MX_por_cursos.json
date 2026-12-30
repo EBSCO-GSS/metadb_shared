@@ -1,0 +1,13 @@
+{
+    "displayName": "Course reserves: items by course",
+    "description": "Items on course reserve with title, ISBN, barcode, subjects and call number, grouped by course",
+    "instructions": "Optionally enter the exact name of a term to filter. Leave blank to see all course reserves.",
+    "parameters": [
+        {
+            "name": "term_name",
+            "displayName": "Term name",
+            "type": "text",
+            "required": false
+        }
+    ]
+}
